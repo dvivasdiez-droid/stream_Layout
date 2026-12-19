@@ -1,0 +1,53 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "*"
+	},
+	"id": "streamer.streamlayout",
+	"name": "Stream Layout",
+	"version": "v1.0.0",
+	"developer": "Streamer",
+	"description": "Tú ves el nivel en modo layout (sin decoración) y el stream, Medal, Discord y TikTok Live Studio ven el nivel normal.",
+	"tags": ["utility", "offline"],
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Activar modo layout privado",
+			"description": "Muestra el layout solo para ti. También puedes alternarlo con la tecla elegida abajo.",
+			"default": true
+		},
+		"hotkey": {
+			"type": "string",
+			"name": "Tecla para activar/desactivar",
+			"description": "Tecla de atajo (una de F1-F12). Funciona con el juego en primer plano.",
+			"default": "F8",
+			"one-of": ["F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10", "F11", "F12"]
+		},
+		"render-scale": {
+			"type": "float",
+			"name": "Calidad del layout",
+			"description": "1.0 = máxima calidad. Bájalo (0.5 - 0.75) si pierdes FPS.",
+			"default": 0.75,
+			"min": 0.25,
+			"max": 1.0,
+			"control": {
+				"slider": true
+			}
+		},
+		"hide-background": {
+			"type": "bool",
+			"name": "Ocultar fondo",
+			"default": true
+		},
+		"hide-decoration": {
+			"type": "bool",
+			"name": "Ocultar objetos de decoración",
+			"default": true
+		},
+		"bg-color": {
+			"type": "rgb",
+			"name": "Color de fondo del layout",
+			"default": [28, 28, 34]
+		}
+	}
+}
